@@ -1,0 +1,11 @@
+streamlit
+pandas
+openpyxl
+plotly
+numpy
+pyarrow
+reportlab
+matplotlib
+google-genai
+openai
+jinja2
